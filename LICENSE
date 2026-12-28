@@ -1,0 +1,13 @@
+Orchestrator License
+
+Copyright (c) 2026 LynxIT (https://lynxit.eu). All rights reserved.
+
+You may install and use Orchestrator free of charge, for private and commercial work, and make copies for your own use.
+
+Without written permission from LynxIT you may not sell, rent, publish or redistribute Orchestrator, or distribute changed versions of it. What you create with Orchestrator is yours.
+
+Orchestrator runs AI agents that change files and run commands on your computer. It is provided "as is", without warranty of any kind. As far as the law allows, LynxIT is not liable for any damage or loss that comes from using it.
+
+The third-party components in Orchestrator stay under their own licenses, which take precedence for those components. They are listed in THIRD_PARTY_NOTICES.md and in the app under App settings > About > Open-source licences.
+
+Later versions of Orchestrator may come under other terms. This license keeps applying to the version you received it with.
